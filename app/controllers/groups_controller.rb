@@ -4,24 +4,23 @@ class GroupsController < ApplicationController
   # GET /groups
   def index
     @groups = Group.all
-
-    render json: @groups
+render json: @groups
   end
 
-  # GET /groups/1
-  def show
-    render json: @group
-  end
+      # GET /groups/1
+      def show
+        render json: @group
+      end
 
   # POST /groups
   def create
     @group = Group.new(group_params)
 
-    if @group.save
-      render json: @group, status: :created, location: @group
-    else
-      render json: @group.errors, status: :unprocessable_content
-    end
+  if @group.save
+    render json: @group, status: :created, location: @group
+  else
+    render json: @group.errors, status: :unprocessable_content
+  end
   end
 
   # PATCH/PUT /groups/1
