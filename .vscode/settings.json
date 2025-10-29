@@ -1,0 +1,6 @@
+{
+    "rubyLsp.linters": ["rubocop"],
+    "rubyLsp.rubyVersionManager": {
+        "identifier": "rbenv"
+    }
+}
